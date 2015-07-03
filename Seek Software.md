@@ -1,3 +1,7 @@
+* [Android Releases](https://github.com/lod/seek-thermal-documentation/wiki/Seek-Software#android-releases)
+* [Software Internals](https://github.com/lod/seek-thermal-documentation/wiki/Seek-Software#software-internals)
+* [Performance](https://github.com/lod/seek-thermal-documentation/wiki/Seek-Software#performance)
+
 # Android Releases
 
 ## 1.9.1
@@ -8,7 +12,7 @@ Released: 2015-06-30
 
 ## 1.8.4
 
-Report that update adds a large number of dead pixels
+Report that update adds a large number of dead pixels  
 http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg628171/#msg628171
 
 ## 1.8.0
@@ -145,10 +149,10 @@ http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/
 
 # Performance
 
-Temperature values, Seek vs calibrated FLIR
-Decent above 20 degrees, error grows below this point
+Temperature values, Seek vs calibrated FLIR.
+Decent above 20 degrees, error grows below this point.  
 http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg586977/#msg586977
 
-Reading of objects at -18.5 degrees C are poor
+Reading of objects at -18.5 degrees C is poor.  
 http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg584884/#msg584884
 
