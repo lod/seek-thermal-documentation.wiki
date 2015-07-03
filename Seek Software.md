@@ -20,31 +20,31 @@ Camera Software: 1.3.0.0
 
 ## 1.7.4
 
-Released: 2015-01-09
-Camera Hardware: 0.0.0.5
-Camera Software: 1.3.0.0
-Application Software: 1.4.7.4
-Image processing software: 1.6.0.0
+Released: 2015-01-09  
+Camera Hardware: 0.0.0.5  
+Camera Software: 1.3.0.0  
+Application Software: 1.4.7.4  
+Image processing software: 1.6.0.0  
 
-Fixes gradient issues
-Improves fine detail
-Removes emissivity setting
-Reads 4 degrees low (target 42deg C, read 38deg C), not an issue in 1.4.0
+  * Fixes gradient issues
+  * Improves fine detail
+  * Removes emissivity setting
+  * Reads 4 degrees low (target 42deg C, read 38deg C), not an issue in 1.4.0
 
 ## 1.6.0
-Released: 2014-11-27
-Camera Hardware: 0.0.0.5
-Camera Software: 1.3.0.0
+Released: 2014-11-27  
+Camera Hardware: 0.0.0.5  
+Camera Software: 1.3.0.0  
 
-Claimed to address thermal gradient problem.
-Does not change gradient issue.
-All temperature measurements incorrect by large margin (30 degrees reads as 84 degrees)
-Was withdrawn by Seek, users reverted to 1.4.0
+  * Claimed to address thermal gradient problem.
+  * Does not change gradient issue.
+  * All temperature measurements incorrect by large margin (30 degrees reads as 84 degrees)
+  * Was withdrawn by Seek, users reverted to 1.4.0
 
 ## 1.4.0
-Camera Hardware: 0.0.0.5
-Camera Software: 1.3.0.0
-Application Software: 1.4.0.2
+Camera Hardware: 0.0.0.5  
+Camera Software: 1.3.0.0  
+Application Software: 1.4.0.2  
 
 
 # Software Internals
@@ -140,6 +140,7 @@ The functions exported by the compiled libraries can be listed.
 From this we can see some of the post-processing steps used by Seek.
 
 From 1.4.0.2 we have:
+
     A Kalman filter
     Median filtering
     Bilateral filtering
