@@ -1,3 +1,13 @@
+* [WinUsbDotNet by Stephen Stair](#winusbdotnet-by-stephen-stair)
+* [WinUsbDotNet by Miguel Parra](#winusbdotnet-by-miguel-parra)
+* [SeekThermal by Joe-C](#seekthermal-by-joe-c)
+* [Seek App by Frenky](#seek-app-by-frenky)
+* [Code Snippets by Frenky](#code-snippets-by-frenky)
+* [Seek by Cynfab](#seek-by-cynfab)
+* [pyseek by Fry-kun](#pyseek-by-fry-kun)
+* [libseekthermal by Ralf Kaestner](#libseekthermal-by-ralf-kaestner)
+* [ThermalView by JadeW](#thermalview-by-jadew)
+
 # WinUsbDotNet by Stephen Stair
 GUI client written in C#
 Supports Windows
