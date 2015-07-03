@@ -1,8 +1,20 @@
+* [Microbolometer](#microbolometer)
+* [Lens](#lens)
+* [XR version](#xr-version)
+* [Shutter](#shutter)
+* [PCB](#pcb)
+* [Thermometer](#thermometer)
+* [Reverse engineering cost analysis](#reverse-engineering-cost-analysis)
+* [Capture of USB data stream](#capture-of-usb-data-stream)
+* [Third party macro lens](#third-party-macro-lens)
+* [Add ons](#add-ons)
+
+
 # Microbolometer
 
-Raytheon EXC001
-206x156 pixels, pixel size of 12um
-Uncooled microbolometer array
+Raytheon EXC001  
+206x156 pixels, pixel size of 12um  
+Uncooled microbolometer array  
 
 # Lens
 
@@ -19,18 +31,18 @@ Clarity is worse than pure Germanium due to micro fractures.
 Replacing lens with a pure Germanium should be accompanied with post-processing changes to compensate for the different characteristics of the lens.
 
 
-http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg579786/#msg579786
-http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg608959/#msg608959
-http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg609025/#msg609025
-http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg566129/#msg566129
-http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg557172/#msg557172
+http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg579786/#msg579786  
+http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg608959/#msg608959  
+http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg609025/#msg609025  
+http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg566129/#msg566129  
+http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg557172/#msg557172  
 
 # XR version
 
-The lens of the standard product is replaced with an adjustable focus lens.
-This lens has a narrower field of view with an adjustable focus.
-Is capable of making out a person at 150m
-Minimum focus distance is 10cm
+The lens of the standard product is replaced with an adjustable focus lens.  
+This lens has a narrower field of view with an adjustable focus.  
+Is capable of making out a person at 150m  
+Minimum focus distance is 10cm  
 
 Same hardware (0.0.0.5), firmware (1.3.0.0) and Android software versions as normal product.
 
@@ -42,10 +54,10 @@ Shutter is magnetically controlled and can be overridden with an external magnet
 
 # PCB
 
-PCB layers have been ground back and each layer captured as images
+PCB layers have been ground back and each layer captured as images  
 http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg593876/#msg593876
 
-Some layers have been converted to Inkscape documents
+Some layers have been converted to Inkscape documents  
 http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg594789/#msg594789
 
 # Thermometer
@@ -64,14 +76,14 @@ All the price details are provided as blurred images. The unblurred version reta
 
 Some of the hardware details are useful and have been incorporated into this document.
 
-http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg697590/#msg697590
-http://www.slideshare.net/Yole_Developpement/yole-seek-thermalinfraredcameraandraytheonirmicrobolometersample
-http://www.systemplus.fr/wp-content/uploads/2015/01/S-C_RS201_Seek-Thermal-Camera_Sample.pdf
+http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg697590/#msg697590  
+http://www.slideshare.net/Yole_Developpement/yole-seek-thermalinfraredcameraandraytheonirmicrobolometersample  
+http://www.systemplus.fr/wp-content/uploads/2015/01/S-C_RS201_Seek-Thermal-Camera_Sample.pdf  
 http://www.systemplus.fr/wp-content/uploads/2015/01/S-C_RS201_Seek-Thermal-Camera_Sample_V2.pdf
 
 # Capture of USB data stream
 
-Total phase data center files (free download)
+Total phase data center files (free download)  
 http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg533801/#msg533801
 
 # Third party macro lens
@@ -82,6 +94,6 @@ http://www.ebay.com/itm/NEW-SEEK-THERMAL-Macro-Lens-CAMERA-IMAGING-ANDROID-FLIR-
 
 # Add ons
 
-3D printed external case
-Allows mounting to other objects with physical protection, particularly of the usb connector.
+3D printed external case  
+Allows mounting to other objects with physical protection, particularly of the usb connector.  
 http://www.shapeways.com/product/WN6JV386C/seek-thermal-dock
