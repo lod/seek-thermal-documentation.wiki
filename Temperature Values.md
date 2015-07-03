@@ -1,14 +1,17 @@
-Seek Thermal sensor: raw:  6384 temp: -40.0 deg C
-Seek Thermal sensor: raw:  6625 temp: -31.1 deg C
-Seek Thermal sensor: raw:  7903 temp:  16.2 deg C
-Seek Thermal sensor: raw: 15766 temp: 307.1 deg C
-Seek Thermal sensor: raw: 16384 temp: 330.0 deg C
+|  Raw  | Measured deg C | Measured deg K |
+|  6384 |     -40.0      |     233.15     |
+|  6625 |     -31.1      |     242.05     |
+|  7903 |      16.2      |     256.95     |
+| 15766 |     307.1      |     580.25     |
+| 16384 |     330.0      |     603.15     |
 
 http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg564516/#msg564516
 
-31500 = 0 deg C
-33000 = 97 deg F
-http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg538322/#msg538322
+From the Android code we know that raw values are converted first to Kelvins.
 
-Raw values are provided in Kelvins
-Code has been found to convert Kelvins to Celsius and Fahrenheit.
+A linear equation fits these samples reasonably well, the zero crossing version is probably more correct.  
+kelvin(x) = 0.0363691 \* x  
+kelvin(x) = -18.763 + 0.0378683\*x Kelvin
+
+![graph of linear equation fits](images/raw_k.png)
+
