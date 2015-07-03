@@ -2,19 +2,19 @@
 
 Melexis manufactures a 16x4 pixel infrared array, the MLX90621. This is the successor to their MLX90620.
 
-It has a range of -20 to 300 degrees C.
-Comes with three field of view options, 30x120 degrees, 60x15 degrees, 40x10 degrees.
-Configurable frame rate of 0.5-512Hz
-I2C interface
+  * Has a range of -20 to 300 degrees C.
+  * Comes with three field of view options, 30x120 degrees, 60x15 degrees, 40x10 degrees.
+  * Configurable frame rate of 0.5-512Hz
+  * I2C interface
 
 http://www.melexis.com/Infrared-Thermometer-Sensors/Infrared-Thermometer-Sensors/MLX90621-823.aspx
 
 # Panasonic Grid-Eye
 
-Panasonic manufactures an 8x8 pixel infrared array, the AMG88.
-Configurable frame rate of 1-10Hz
-I2C interface
-Availability is limited by Japanese government export restrictions, end use and country are both factors.
+  * An 8x8 pixel infrared array, the AMG88.
+  * Configurable frame rate of 1-10Hz
+  * I2C interface
+  * Availability is limited by Japanese government export restrictions, end use and country are both factors.
 
 http://na.industrial.panasonic.com/products/sensors/sensors-automotive-industrial-applications/grid-eye-infrared-array-sensor
 
@@ -22,21 +22,21 @@ http://na.industrial.panasonic.com/products/sensors/sensors-automotive-industria
 
 Project by Erik Beall to create a hand held thermal imaging device.
 
-Uses a Heimann sensor element, sites 82x62 imaging array (not publicly available)
+Uses a Heimann sensor element, sites 82x62 imaging array (not publicly available)  
 http://www.heimannsensor.com/products_imaging.php
 
-Martin Lorton's Video Blog takes a look at the construction.
+Martin Lorton's Video Blog takes a look at the construction.  
 https://www.youtube.com/watch?v=uQyaKQbL6Ck
 
-Successful kickstarter campaign raised $143,126 with 502 backers and ended 2015-05-05.
-Kickstarter products are planned to ship in January 2016.
+Successful kickstarter campaign raised $143,126 with 502 backers and ended 2015-05-05.  
+Kickstarter products are planned to ship in January 2016.  
 https://www.kickstarter.com/projects/ebeall/hemavision-smart-thermal-imaging-with-computer-vis/description
 
-This followed an unsuccessful campaign for a phone addon in September 2014.
-The campaign had 654 backers and raised $155,919, short of the $200,000 required.
+This followed an unsuccessful campaign for a phone addon in September 2014.  
+The campaign had 654 backers and raised $155,919, short of the $200,000 required.  
 https://www.kickstarter.com/projects/ebeall/hemaimager-accessible-thermal-imaging-for-smart-de
 
-As part of the first campaign Erik participated in a reddit ask-me-anything
+As part of the first campaign Erik participated in a reddit ask-me-anything  
 https://www.reddit.com/r/IAmA/comments/2erlao/hi_im_erik_beall_mri_physicist_studying_brains_by/
 
 # Panning Linear thermal array - patent
