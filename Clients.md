@@ -85,6 +85,6 @@ Source code: https://github.com/rzva/ThermalView
 Announcement: http://www.eevblog.com/forum/chat/seekthermal-how-to-correct-the-image-received-from-the-sensor/msg696895/#msg696895  
 
 # libseek by Jérôme Carretero
-MIT License
-C++ with libusb
+MIT License  
+C++ with libusb  
 Source code: https://github.com/zougloub/libseek
