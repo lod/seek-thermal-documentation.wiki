@@ -7,6 +7,7 @@
 * [pyseek by Fry-kun](#pyseek-by-fry-kun)
 * [libseekthermal by Ralf Kaestner](#libseekthermal-by-ralf-kaestner)
 * [ThermalView by JadeW](#thermalview-by-jadew)
+* [libseek by Jérôme Carretero](#libseek-by-jérôme-carretero)
 
 # WinUsbDotNet by Stephen Stair
 GUI client written in C#  
@@ -83,3 +84,7 @@ C++ with wxWidgets and libusb
 Source code: https://github.com/rzva/ThermalView  
 Announcement: http://www.eevblog.com/forum/chat/seekthermal-how-to-correct-the-image-received-from-the-sensor/msg696895/#msg696895  
 
+# libseek by Jérôme Carretero
+MIT License
+C++ with libusb
+Source code: https://github.com/zougloub/libseek
