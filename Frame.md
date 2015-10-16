@@ -60,6 +60,9 @@ http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/
 
 http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg553805/#msg553805
 
+More advanced technique, identify bad pixels and interpolate values from a weighted sum
+[issue #3 raised by zougloub](../../issues/3)
+
 # Thermal gradient
 
 The initial Seek Thermal software displayed a thermal gradient from at the side or corner of most devices. The impact varied, some users reported an error of ten degrees.
