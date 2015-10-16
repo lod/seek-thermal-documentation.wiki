@@ -29,22 +29,28 @@ Initial frame dissection
 http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg533867/#msg533867
 
 # Frame ID
-# Calibration
 
 Frames have an ID stored in pixel 10
 
-ID 1 is the first calibration frame  
-ID 3 is a data frame  
-ID 6 is a pre-calibration frame  
-ID 4 Looks like sensor calibration data  
-ID 5 half black, half bands  
-ID 7 Looks like sensor calibration data  
-ID 8 Looks like sensor calibration data  
-ID 9 is a gradient, with some distortion  
-ID 10 Looks like sensor calibration data  
+<table>
+<tr><td>ID 1</td><td>&nbsp;</td><td>First calibration frame</td></tr>
+<tr><td>ID 3</td><td>&nbsp;</td><td>A data frame</td></tr>
+<tr><td>ID 6</td><td>&nbsp;</td><td>A pre-calibration frame</td></tr>
+<tr><td>ID 4</td><td><img src="https://cloud.githubusercontent.com/assets/998040/10300567/3825c334-6bc6-11e5-8112-48cda8a1a61b.png"></td><td> Looks like sensor calibration data</td></tr>
+<tr><td>ID 5</td><td><img src="https://cloud.githubusercontent.com/assets/998040/10300564/3822db06-6bc6-11e5-87a0-67b492a5b5f7.png"></td><td>Half black, half bands</td></tr>
+<tr><td>ID 7</td><td><img src="https://cloud.githubusercontent.com/assets/998040/10300566/38251e16-6bc6-11e5-8106-e1ce3b513007.png"></td><td> Looks like sensor calibration data</td></tr>
+<tr><td>ID 8</td><td><img src="https://cloud.githubusercontent.com/assets/998040/10300562/382128b0-6bc6-11e5-8c21-8e8741e57b9e.png"></td><td> Looks like sensor calibration data</td></tr>
+<tr><td>ID 9</td><td><img src="https://cloud.githubusercontent.com/assets/998040/10300565/38241462-6bc6-11e5-976e-1ebc31277ccc.png"></td><td>A gradient, with some distortion</td></tr>
+<tr><td>ID 10</td><td><img src="https://cloud.githubusercontent.com/assets/998040/10300563/3821df1c-6bc6-11e5-8371-af1fcc83110a.png"></td><td> Looks like sensor calibration data</td></tr>
+</table>
 
 http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg555452/#msg555452  
 http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg555671/#msg555671
+[issue #2 raised by zougloub](../../issues/2)
+
+# Calibration
+
+
 
 # Hexagon pattern
 
@@ -67,9 +73,9 @@ More advanced technique, identify bad pixels and interpolate values from a weigh
 
 The initial Seek Thermal software displayed a thermal gradient from at the side or corner of most devices. The impact varied, some users reported an error of ten degrees.
 
-This was fixed by Seek Thermal in the 1.7.4 software release on the 9th of January 2015.
+This was fixed by Seek Thermal in the 1.7.4 software release on the 9th of January 2015. From analysing version numbers and testing behaviour it is clear that the fix is performed in a software algorithm by the Android application.
 
-Seek has not publicly documented how the problem was solved or the root cause of the issues. Alternative clients currently do not have the problem solved.
+Seek has not publicly documented how the problem was solved or the root cause of the issues.
 
 Speculation on the root cause:
 
@@ -84,21 +90,24 @@ Speculation on the root cause:
 
   * Discussion was also had on the shutter and its impact on the gradient, either through the shutter heating or not closing fully before a capture.
 
+Heat from the sensor reflecting off lens housing matches all the observed symptoms. It explains how the problem gets worse over time as the sensor warms up, how realigning the lens housing can fix the problem and minor alignment differences between devices explains the varying degree of the problem.
 
-Speculation on the Seek software solution:
+The technique used by Seek has been documented as an Octave script. Fundamentally the process is to identify flat frames and use them to build a correction gradient.
 
-  * Device temperature:  
-    After the 1.7.4 release of software several people reported the device running cooler, however running the device to warm it then switching versions showed an immediate fix.  
-    This, combined with the lack of firmware version changes suggests that the temperature of the device is not significant to the fix.
+[Gradient correction technique](../../tree/master/scripts/thermal_gradient)
 
-  * Shutter timing is unchanged between versions.
-
-  * Power usage is unchanged between versions.
-
-  * Camera software (firmware) version has not changed, so fix is probably in Android software.
-
-  * Addition of image processing software version suggests that this module is new and probably responsible for the fix.
-
+<table>
+<tbody><tr>
+<td style="border: none;"><img width="250px" src="http://david.tulloh.id.au/wp-uploads/2015/08/floor_pre.png"><br><span style="display: block; text-align: center;" class="caption">Before &mdash; Floor</span></td>
+<td style="border: none;"><img width="250px" src="http://david.tulloh.id.au/wp-uploads/2015/08/floor_post.png"><br><span style="display: block; text-align: center;" class="caption">After &mdash; Floor</span></td>
+</tr>
+</tbody></table>
+<table>
+<tbody><tr>
+<td style="border: none;"><img width="250px" src="http://david.tulloh.id.au/wp-uploads/2015/08/face_pre.png"><br><span style="display: block; text-align: center;" class="caption">Before &mdash; Face</span></td>
+<td style="border: none;"><img width="250px" src="http://david.tulloh.id.au/wp-uploads/2015/08/face_post.png"><br><span style="display: block; text-align: center;" class="caption">After &mdash; Face</span></td>
+</tr>
+</tbody></table>
 
 
 # Banding
