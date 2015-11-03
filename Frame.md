@@ -28,6 +28,9 @@ Pixel 10 stores the frame type ID.
 Initial frame dissection  
 http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg533867/#msg533867
 
+More info:
+http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg545910/#msg545880
+
 # Frame ID
 
 Frames have an ID stored in pixel 10
@@ -143,6 +146,5 @@ The aim was to calculate the impact of the gradient which would then allow a cor
 
 Examination of calibration frame pixels, speculation of parametric equation values  
 http://www.eevblog.com/forum/testgear/yet-another-cheap-thermal-imager-incoming/msg545876/#msg545876
-
 
 
